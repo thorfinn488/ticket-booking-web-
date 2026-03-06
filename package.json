@@ -1,0 +1,12 @@
+{
+  "name": "assignment-5-express-api",
+  "version": "1.0.0",
+  "description": "Express.js Backend APIs - Arrays only, REST, no DB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
